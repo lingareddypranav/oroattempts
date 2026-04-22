@@ -1,0 +1,24 @@
+# secrets
+.env
+
+# cloned upstream
+oro/
+
+# large trajectory logs (keep scores.json and run.meta, ignore raw)
+results/*/raw.jsonl
+
+# current promoted agent — flip to tracked by removing this line if you want submission history in git
+submission/agent.py
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# tooling / os
+.DS_Store
+.venv/
+.idea/
+.vscode/
+.claude/
+.playwright-mcp/
